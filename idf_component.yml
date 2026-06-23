@@ -1,0 +1,8 @@
+version: "0.1.0"
+description: "Minimal SH1107 128x128 OLED driver (I2C) for ESP-IDF"
+url: "https://github.com/manorastroman/esp-sh1107"
+issues: "https://github.com/manorastroman/esp-sh1107/issues"
+repository: "https://github.com/manorastroman/esp-sh1107.git"
+dependencies:
+  idf:
+    version: ">=5.2"
