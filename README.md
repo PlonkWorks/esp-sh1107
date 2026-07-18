@@ -18,7 +18,7 @@ In your project's main component manifest (`main/idf_component.yml`, or
 ```yaml
 dependencies:
   sh1107:
-    git: https://github.com/YOURNAME/esp-sh1107.git
+    git: https://github.com/manorastroman/esp-sh1107.git
     version: "main"        # or a release tag like "1.0.0"
 ```
 
@@ -27,7 +27,7 @@ It's fetched into `managed_components/` on the next build.
 ### Option B — Git submodule
 
 ```bash
-git submodule add https://github.com/YOURNAME/esp-sh1107.git components/sh1107
+git submodule add https://github.com/manorastroman/esp-sh1107.git components/sh1107
 ```
 
 ESP-IDF (and PlatformIO's IDF build) auto-discovers components in `components/`.
